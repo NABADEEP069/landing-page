@@ -1,4 +1,4 @@
-// app/page.tsx
+
 import Header from "@/components/Header";
 import Main from "@/components/main";
 

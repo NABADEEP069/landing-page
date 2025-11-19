@@ -1,4 +1,4 @@
-// app/layout.tsx
+
 import "./globals.css";
 import type { Metadata } from "next";
 
@@ -14,7 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      {/* Add a background color to the body */}
+      
       <body className="bg-gray-100">{children}</body>
     </html>
   );
